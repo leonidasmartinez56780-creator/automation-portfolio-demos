@@ -1,0 +1,42 @@
+﻿snapshot_date,store,sku,product_name,category,currency,price,stock_status,dataset
+2026-12-28,Alpenwerk Home,HO-1001,Ergo Mesh Office Chair,Furniture,EUR,232.86,in_stock,SAMPLE DEMO DATASET
+2026-12-28,Harbor & Co.,HO-1001,Ergo Mesh Office Chair,Furniture,GBP,176.93,in_stock,SAMPLE DEMO DATASET
+2026-12-28,Northline Supply,HO-1001,Ergo Mesh Office Chair,Furniture,USD,214.74,in_stock,SAMPLE DEMO DATASET
+2026-12-28,Alpenwerk Home,HO-1002,Electric Standing Desk 140 cm,Furniture,EUR,368.23,in_stock,SAMPLE DEMO DATASET
+2026-12-28,Harbor & Co.,HO-1002,Electric Standing Desk 140 cm,Furniture,GBP,334.42,in_stock,SAMPLE DEMO DATASET
+2026-12-28,Northline Supply,HO-1002,Electric Standing Desk 140 cm,Furniture,USD,424.71,out_of_stock,SAMPLE DEMO DATASET
+2026-12-28,Alpenwerk Home,HO-1003,Adjustable Monitor Arm,Accessories,EUR,90.86,in_stock,SAMPLE DEMO DATASET
+2026-12-28,Harbor & Co.,HO-1003,Adjustable Monitor Arm,Accessories,GBP,67.98,in_stock,SAMPLE DEMO DATASET
+2026-12-28,Northline Supply,HO-1003,Adjustable Monitor Arm,Accessories,USD,89.00,in_stock,SAMPLE DEMO DATASET
+2026-12-28,Alpenwerk Home,HO-1004,Mechanical Keyboard K75,Electronics,EUR,121.83,out_of_stock,SAMPLE DEMO DATASET
+2026-12-28,Harbor & Co.,HO-1004,Mechanical Keyboard K75,Electronics,GBP,101.57,in_stock,SAMPLE DEMO DATASET
+2026-12-28,Northline Supply,HO-1004,Mechanical Keyboard K75,Electronics,USD,110.75,in_stock,SAMPLE DEMO DATASET
+2026-12-28,Alpenwerk Home,HO-1005,Wireless Ergonomic Mouse,Electronics,EUR,56.81,in_stock,SAMPLE DEMO DATASET
+2026-12-28,Harbor & Co.,HO-1005,Wireless Ergonomic Mouse,Electronics,GBP,36.42,in_stock,SAMPLE DEMO DATASET
+2026-12-28,Northline Supply,HO-1005,Wireless Ergonomic Mouse,Electronics,USD,60.18,in_stock,SAMPLE DEMO DATASET
+2026-12-28,Alpenwerk Home,HO-1006,27-inch QHD Monitor,Electronics,EUR,244.62,in_stock,SAMPLE DEMO DATASET
+2026-12-28,Harbor & Co.,HO-1006,27-inch QHD Monitor,Electronics,GBP,241.13,out_of_stock,SAMPLE DEMO DATASET
+2026-12-28,Northline Supply,HO-1006,27-inch QHD Monitor,Electronics,USD,325.12,in_stock,SAMPLE DEMO DATASET
+2026-12-28,Alpenwerk Home,HO-1007,USB-C Docking Station,Electronics,EUR,142.10,in_stock,SAMPLE DEMO DATASET
+2026-12-28,Harbor & Co.,HO-1007,USB-C Docking Station,Electronics,GBP,125.44,in_stock,SAMPLE DEMO DATASET
+2026-12-28,Northline Supply,HO-1007,USB-C Docking Station,Electronics,USD,147.51,out_of_stock,SAMPLE DEMO DATASET
+2026-12-28,Alpenwerk Home,HO-1008,Noise-Canceling Headset,Electronics,EUR,174.03,in_stock,SAMPLE DEMO DATASET
+2026-12-28,Harbor & Co.,HO-1008,Noise-Canceling Headset,Electronics,GBP,136.72,out_of_stock,SAMPLE DEMO DATASET
+2026-12-28,Northline Supply,HO-1008,Noise-Canceling Headset,Electronics,USD,164.68,in_stock,SAMPLE DEMO DATASET
+2026-12-28,Alpenwerk Home,HO-1009,LED Desk Lamp Pro,Lighting,EUR,56.21,in_stock,SAMPLE DEMO DATASET
+2026-12-28,Harbor & Co.,HO-1009,LED Desk Lamp Pro,Lighting,GBP,50.39,in_stock,SAMPLE DEMO DATASET
+2026-12-28,Northline Supply,HO-1009,LED Desk Lamp Pro,Lighting,USD,64.64,in_stock,SAMPLE DEMO DATASET
+2026-12-28,Alpenwerk Home,HO-1010,Aluminum Laptop Stand,Accessories,EUR,43.33,in_stock,SAMPLE DEMO DATASET
+2026-12-28,Harbor & Co.,HO-1010,Aluminum Laptop Stand,Accessories,GBP,30.90,in_stock,SAMPLE DEMO DATASET
+2026-12-28,Northline Supply,HO-1010,Aluminum Laptop Stand,Accessories,USD,45.90,in_stock,SAMPLE DEMO DATASET
+2026-12-28,Alpenwerk Home,HO-1011,Felt Desk Mat XL,Accessories,EUR,29.93,out_of_stock,SAMPLE DEMO DATASET
+2026-12-28,Harbor & Co.,HO-1011,Felt Desk Mat XL,Accessories,GBP,24.19,in_stock,SAMPLE DEMO DATASET
+2026-12-28,Northline Supply,HO-1011,Felt Desk Mat XL,Accessories,USD,33.24,in_stock,SAMPLE DEMO DATASET
+2026-12-28,Alpenwerk Home,HO-1012,Full HD Webcam,Electronics,EUR,75.34,in_stock,SAMPLE DEMO DATASET
+2026-12-28,Harbor & Co.,HO-1012,Full HD Webcam,Electronics,GBP,62.81,in_stock,SAMPLE DEMO DATASET
+2026-12-28,Northline Supply,HO-1012,Full HD Webcam,Electronics,USD,78.21,in_stock,SAMPLE DEMO DATASET
+2026-12-28,Alpenwerk Home,HO-1013,Oak Bookshelf,Furniture,EUR,189.26,in_stock,SAMPLE DEMO DATASET
+2026-12-28,Harbor & Co.,HO-1013,Oak Bookshelf,Furniture,GBP,144.35,in_stock,SAMPLE DEMO DATASET
+2026-12-28,Northline Supply,HO-1013,Oak Bookshelf,Furniture,USD,189.00,in_stock,SAMPLE DEMO DATASET
+2026-12-28,Alpenwerk Home,HO-1014,Smart Floor Lamp,Lighting,EUR,112.39,in_stock,SAMPLE DEMO DATASET
+2026-12-28,Harbor & Co.,HO-1014,Smart Floor Lamp,Lighting,GBP,93.70,in_stock,SAMPLE DEMO DATASET

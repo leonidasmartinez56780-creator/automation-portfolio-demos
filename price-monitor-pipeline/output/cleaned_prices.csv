@@ -1,0 +1,42 @@
+﻿snapshot_date,store,sku,product_name,category,currency,price,price_usd,previous_price,previous_price_usd,change_usd,change_pct,price_status,stock_status,previous_stock_status,stock_change,alerts,source_file
+2026-12-28,Alpenwerk Home,HO-1001,Ergo Mesh Office Chair,Furniture,EUR,232.86,251.49,232.86,251.49,0.00,0.000000,Unchanged,in_stock,in_stock,,,alpenwerk_page_1.html
+2026-12-28,Harbor & Co.,HO-1001,Ergo Mesh Office Chair,Furniture,GBP,176.93,224.70,188.22,239.04,-14.34,-0.059983,Price drop,in_stock,in_stock,,Price drop,harbor_page_1.html
+2026-12-28,Northline Supply,HO-1001,Ergo Mesh Office Chair,Furniture,USD,214.74,214.74,244.02,244.02,-29.28,-0.119990,Price drop,in_stock,in_stock,,Price drop,northline_page_1.html
+2026-12-28,Alpenwerk Home,HO-1002,Electric Standing Desk 140 cm,Furniture,EUR,368.23,397.69,409.14,441.87,-44.18,-0.099990,Price drop,in_stock,in_stock,,Price drop,alpenwerk_page_1.html
+2026-12-28,Harbor & Co.,HO-1002,Electric Standing Desk 140 cm,Furniture,GBP,334.42,424.71,334.42,424.71,0.00,0.000000,Unchanged,in_stock,in_stock,,,harbor_page_1.html
+2026-12-28,Northline Supply,HO-1002,Electric Standing Desk 140 cm,Furniture,USD,424.71,424.71,424.71,424.71,0.00,0.000000,Unchanged,out_of_stock,in_stock,Newly out of stock,Newly out of stock,northline_page_1.html
+2026-12-28,Alpenwerk Home,HO-1003,Adjustable Monitor Arm,Accessories,EUR,90.86,98.13,86.53,93.45,4.68,0.050040,Price increase,in_stock,in_stock,,Price increase,alpenwerk_page_1.html
+2026-12-28,Harbor & Co.,HO-1003,Adjustable Monitor Arm,Accessories,GBP,67.98,86.33,67.98,86.33,0.00,0.000000,Unchanged,in_stock,out_of_stock,Back in stock,Back in stock,harbor_page_1.html
+2026-12-28,Northline Supply,HO-1003,Adjustable Monitor Arm,Accessories,USD,89.00,89.00,89.00,89.00,0.00,0.000000,Unchanged,in_stock,in_stock,,,northline_page_1.html
+2026-12-28,Alpenwerk Home,HO-1004,Mechanical Keyboard K75,Electronics,EUR,121.83,131.58,121.83,131.58,0.00,0.000000,Unchanged,out_of_stock,in_stock,Newly out of stock,Newly out of stock,alpenwerk_page_1.html
+2026-12-28,Harbor & Co.,HO-1004,Mechanical Keyboard K75,Electronics,GBP,101.57,128.99,101.57,128.99,0.00,0.000000,Unchanged,in_stock,in_stock,,,harbor_page_1.html
+2026-12-28,Northline Supply,HO-1004,Mechanical Keyboard K75,Electronics,USD,110.75,110.75,130.29,130.29,-19.54,-0.149973,Price drop,in_stock,in_stock,,Price drop,northline_page_1.html
+2026-12-28,Alpenwerk Home,HO-1005,Wireless Ergonomic Mouse,Electronics,EUR,56.81,61.35,56.81,61.35,0.00,0.000000,Unchanged,in_stock,in_stock,,,alpenwerk_page_1.html
+2026-12-28,Harbor & Co.,HO-1005,Wireless Ergonomic Mouse,Electronics,GBP,36.42,46.25,45.53,57.82,-11.57,-0.200088,Price drop,in_stock,in_stock,,Price drop,harbor_page_1.html
+2026-12-28,Northline Supply,HO-1005,Wireless Ergonomic Mouse,Electronics,USD,60.18,60.18,60.18,60.18,0.00,0.000000,Unchanged,in_stock,in_stock,,,northline_page_1.html
+2026-12-28,Alpenwerk Home,HO-1006,27-inch QHD Monitor,Electronics,EUR,244.62,264.19,298.32,322.19,-58.00,-0.180008,Price drop,in_stock,in_stock,,Price drop,alpenwerk_page_1.html
+2026-12-28,Harbor & Co.,HO-1006,27-inch QHD Monitor,Electronics,GBP,241.13,306.24,241.13,306.24,0.00,0.000000,Unchanged,out_of_stock,in_stock,Newly out of stock,Newly out of stock,harbor_page_1.html
+2026-12-28,Northline Supply,HO-1006,27-inch QHD Monitor,Electronics,USD,325.12,325.12,312.62,312.62,12.50,0.039985,Price increase,in_stock,in_stock,,Price increase,northline_page_1.html
+2026-12-28,Alpenwerk Home,HO-1007,USB-C Docking Station,Electronics,EUR,142.10,153.47,142.10,153.47,0.00,0.000000,Unchanged,in_stock,in_stock,,,alpenwerk_page_1.html
+2026-12-28,Harbor & Co.,HO-1007,USB-C Docking Station,Electronics,GBP,125.44,159.31,116.15,147.51,11.80,0.079983,Price increase,in_stock,in_stock,,Price increase,harbor_page_1.html
+2026-12-28,Northline Supply,HO-1007,USB-C Docking Station,Electronics,USD,147.51,147.51,147.51,147.51,0.00,0.000000,Unchanged,out_of_stock,in_stock,Newly out of stock,Newly out of stock,northline_page_1.html
+2026-12-28,Alpenwerk Home,HO-1008,Noise-Canceling Headset,Electronics,EUR,174.03,187.95,174.03,187.95,0.00,0.000000,Unchanged,in_stock,in_stock,,,alpenwerk_page_2.html
+2026-12-28,Harbor & Co.,HO-1008,Noise-Canceling Headset,Electronics,GBP,136.72,173.63,136.72,173.63,0.00,0.000000,Unchanged,out_of_stock,in_stock,Newly out of stock,Newly out of stock,harbor_page_2.html
+2026-12-28,Northline Supply,HO-1008,Noise-Canceling Headset,Electronics,USD,164.68,164.68,179.00,179.00,-14.32,-0.080000,Price drop,in_stock,in_stock,,Price drop,northline_page_2.html
+2026-12-28,Alpenwerk Home,HO-1009,LED Desk Lamp Pro,Lighting,EUR,56.21,60.71,60.44,65.28,-4.57,-0.069987,Price drop,in_stock,in_stock,,Price drop,alpenwerk_page_2.html
+2026-12-28,Harbor & Co.,HO-1009,LED Desk Lamp Pro,Lighting,GBP,50.39,64.00,50.39,64.00,0.00,0.000000,Unchanged,in_stock,in_stock,,,harbor_page_2.html
+2026-12-28,Northline Supply,HO-1009,LED Desk Lamp Pro,Lighting,USD,64.64,64.64,64.64,64.64,0.00,0.000000,Unchanged,in_stock,in_stock,,,northline_page_2.html
+2026-12-28,Alpenwerk Home,HO-1010,Aluminum Laptop Stand,Accessories,EUR,43.33,46.80,43.33,46.80,0.00,0.000000,Unchanged,in_stock,in_stock,,,alpenwerk_page_2.html
+2026-12-28,Harbor & Co.,HO-1010,Aluminum Laptop Stand,Accessories,GBP,30.90,39.24,34.72,44.09,-4.85,-0.110023,Price drop,in_stock,in_stock,,Price drop,harbor_page_2.html
+2026-12-28,Northline Supply,HO-1010,Aluminum Laptop Stand,Accessories,USD,45.90,45.90,45.90,45.90,0.00,0.000000,Unchanged,in_stock,in_stock,,,northline_page_2.html
+2026-12-28,Alpenwerk Home,HO-1011,Felt Desk Mat XL,Accessories,EUR,29.93,32.32,29.93,32.32,0.00,0.000000,Unchanged,out_of_stock,out_of_stock,,,alpenwerk_page_2.html
+2026-12-28,Harbor & Co.,HO-1011,Felt Desk Mat XL,Accessories,GBP,24.19,30.72,24.19,30.72,0.00,0.000000,Unchanged,in_stock,in_stock,,,harbor_page_2.html
+2026-12-28,Northline Supply,HO-1011,Felt Desk Mat XL,Accessories,USD,33.24,33.24,31.36,31.36,1.88,0.059949,Price increase,in_stock,in_stock,,Price increase,northline_page_2.html
+2026-12-28,Alpenwerk Home,HO-1012,Full HD Webcam,Electronics,EUR,75.34,81.37,75.34,81.37,0.00,0.000000,Unchanged,in_stock,in_stock,,,alpenwerk_page_2.html
+2026-12-28,Harbor & Co.,HO-1012,Full HD Webcam,Electronics,GBP,62.81,79.77,61.58,78.21,1.56,0.019974,Price increase,in_stock,in_stock,,Price increase,harbor_page_2.html
+2026-12-28,Northline Supply,HO-1012,Full HD Webcam,Electronics,USD,78.21,78.21,78.21,78.21,0.00,0.000000,Unchanged,in_stock,in_stock,,,northline_page_2.html
+2026-12-28,Alpenwerk Home,HO-1013,Oak Bookshelf,Furniture,EUR,189.26,204.40,183.75,198.45,5.95,0.029986,Price increase,in_stock,in_stock,,Price increase,alpenwerk_page_2.html
+2026-12-28,Harbor & Co.,HO-1013,Oak Bookshelf,Furniture,GBP,144.35,183.32,144.35,183.32,0.00,0.000000,Unchanged,in_stock,in_stock,,,harbor_page_2.html
+2026-12-28,Northline Supply,HO-1013,Oak Bookshelf,Furniture,USD,189.00,189.00,189.00,189.00,0.00,0.000000,Unchanged,in_stock,out_of_stock,Back in stock,Back in stock,northline_page_2.html
+2026-12-28,Alpenwerk Home,HO-1014,Smart Floor Lamp,Lighting,EUR,112.39,121.38,,,,,New listing,in_stock,,,New listing,alpenwerk_page_2.html
+2026-12-28,Harbor & Co.,HO-1014,Smart Floor Lamp,Lighting,GBP,93.70,119.00,,,,,New listing,in_stock,,,New listing,harbor_page_2.html

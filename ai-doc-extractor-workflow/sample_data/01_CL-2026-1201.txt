@@ -1,0 +1,19 @@
+SAMPLE DEMO DATASET - Fictional invoice for demonstration only.
+========================================================================
+INVOICE
+Invoice Number: CL-2026-1201
+Vendor: Nimbus Cloud Services
+Invoice Date: 2026-12-01
+Bill To: Demo Company (fictional)
+Currency: USD
+Category: Software
+
+Item | Qty | Unit Price | Amount
+Cloud compute - monthly | 1 | 480.00 | 480.00
+Managed database | 1 | 220.00 | 220.00
+
+Subtotal: USD 700.00
+Tax (8%): USD 56.00
+Total: USD 756.00
+
+Payment terms: Net 30
