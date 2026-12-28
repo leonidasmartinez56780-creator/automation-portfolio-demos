@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Invoice Extraction Dashboard — Sample Demo Dataset</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f4f5fa;color:#172033;font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;line-height:1.5}
+header{background:linear-gradient(120deg,#17153b,#312e81 65%,#4338ca);color:white;padding:42px 24px 76px}
+.wrap{max-width:1240px;margin:auto}
+.top{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+.eyebrow{font-size:12px;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:#c7d2fe}
+h1{font-size:36px;line-height:1.15;margin:12px 0;letter-spacing:-.03em}
+header p{margin:0;color:#e0e7ff}
+.sample{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.3);padding:8px 14px;border-radius:999px;font-size:13px;font-weight:600}
+main{padding:0 24px 48px}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:-44px;margin-bottom:22px}
+.card{background:white;border:1px solid #e5e7ef;border-radius:16px;padding:24px;box-shadow:0 3px 12px rgba(20,24,60,.035)}
+.kpi>span{display:block;color:#64748b;font-size:14px;font-weight:600}
+.kpi strong{display:block;font-size:36px;line-height:1.3;letter-spacing:-.03em}
+.kpi small{color:#64748b;font-size:12px}
+.green{color:#15803d}.red{color:#dc2626}.amber{color:#b45309}
+h2{font-size:18px;margin:0 0 18px;letter-spacing:-.01em}
+.financial{display:grid;grid-template-columns:1.65fr 1fr;gap:22px;margin-bottom:22px}
+.section-head{display:flex;justify-content:space-between;align-items:baseline}
+.muted{color:#64748b;font-size:13px}
+.bar-row{margin:17px 0}
+.bar-label{display:flex;justify-content:space-between;gap:12px;font-size:14px;margin-bottom:6px}
+.bar-label small{color:#94a3b8}
+.track{height:9px;background:#f0f1f6;border-radius:99px;overflow:hidden}
+.bar{height:100%;border-radius:99px}
+.note{font-size:12px;color:#64748b;margin:20px 0 0}
+.total-label{color:#64748b;font-size:13px}
+.big-total{font-size:38px;font-weight:750;letter-spacing:-.04em;margin-bottom:20px}
+dl{margin:0}dl div{display:flex;justify-content:space-between;gap:12px;padding:12px 0;border-top:1px solid #eef0f5;font-size:14px}
+dt{color:#64748b}dd{margin:0;font-weight:650;font-variant-numeric:tabular-nums}
+.anomalies{margin-bottom:22px}
+.anomaly{border:1px solid #fecaca;background:#fff7f7;border-radius:12px;padding:16px 18px;margin-top:12px}
+.anomaly.duplicate{border-color:#fde68a;background:#fffbeb}
+.anomaly-head{display:flex;justify-content:space-between;align-items:center;gap:12px;font-size:14px}
+.anomaly ul{margin:8px 0 0;padding-left:20px;color:#475569;font-size:13px}
+.badge{display:inline-block;white-space:nowrap;border-radius:999px;padding:4px 10px;font-size:11px;font-weight:700}
+.badge.valid{background:#dcfce7;color:#166534}.badge.flagged{background:#fee2e2;color:#b91c1c}.badge.duplicate{background:#fef3c7;color:#92400e}
+.controls{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:16px}
+input,select{font:inherit;font-size:14px;border:1px solid #d8dce7;border-radius:9px;padding:9px 12px;background:white;color:#172033}
+input{flex:1;min-width:200px}
+.table-wrap{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:13px}
+th{text-align:left;color:#64748b;font-size:11px;text-transform:uppercase;letter-spacing:.04em;background:#f8f9fc;padding:12px 10px;white-space:nowrap}
+td{padding:14px 10px;border-bottom:1px solid #eef0f5;white-space:nowrap;font-variant-numeric:tabular-nums}
+.num{text-align:right}
+.expand{border:0;background:none;padding:0;color:#4f46e5;font:inherit;font-weight:650;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+.detail td{background:#f8f9ff;white-space:normal}
+.detail-inner{padding:4px 12px}
+.inner-table td{padding:8px 10px}
+footer{text-align:center;color:#64748b;font-size:12px;margin-top:24px}
+[hidden]{display:none!important}
+@media(max-width:850px){.kpis{grid-template-columns:repeat(2,1fr)}.financial{grid-template-columns:1fr}h1{font-size:28px}}
+@media print{.controls{display:none}body{background:white}.card{box-shadow:none;break-inside:avoid}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<div class="top"><div class="eyebrow">Automated document workflow</div>
+<span class="sample">Sample Demo Dataset</span></div>
+<h1>Invoice Extraction Dashboard</h1>
+<p>Structured invoice data, arithmetic validation, and duplicate detection in one place.</p>
+</div></header>
+<main class="wrap">
+
+    <section class="kpis">
+      <div class="card kpi"><span>Documents processed</span><strong>10</strong><small>All submitted documents</small></div>
+      <div class="card kpi"><span>Validated</span><strong class="green">8</strong><small>Passed all validation checks</small></div>
+      <div class="card kpi"><span>Needs review</span><strong class="red">1</strong><small>Arithmetic or data issues</small></div>
+      <div class="card kpi"><span>Duplicates</span><strong class="amber">1</strong><small>Excluded from financial totals</small></div>
+    </section>
+
+        <section class="financial">
+          <div class="card">
+            <div class="section-head"><h2>Spend by category</h2><span class="muted">USD</span></div>
+            <div class="bar-row">
+              <div class="bar-label"><span>Marketing <small>· 2 invoices</small></span>
+              <b>$2,043.40</b></div>
+              <div class="track"><div class="bar" style="width:100.00%;background:#4f46e5"></div></div>
+            </div><div class="bar-row">
+              <div class="bar-label"><span>Software <small>· 2 invoices</small></span>
+              <b>$1,054.08</b></div>
+              <div class="track"><div class="bar" style="width:51.58%;background:#0d9488"></div></div>
+            </div><div class="bar-row">
+              <div class="bar-label"><span>Professional Services <small>· 1 invoice</small></span>
+              <b>$760.00</b></div>
+              <div class="track"><div class="bar" style="width:37.19%;background:#f59e0b"></div></div>
+            </div><div class="bar-row">
+              <div class="bar-label"><span>Logistics <small>· 1 invoice</small></span>
+              <b>$672.00</b></div>
+              <div class="track"><div class="bar" style="width:32.89%;background:#3b82f6"></div></div>
+            </div><div class="bar-row">
+              <div class="bar-label"><span>Equipment <small>· 1 invoice</small></span>
+              <b>$523.80</b></div>
+              <div class="track"><div class="bar" style="width:25.63%;background:#ec4899"></div></div>
+            </div><div class="bar-row">
+              <div class="bar-label"><span>Travel <small>· 1 invoice</small></span>
+              <b>$468.60</b></div>
+              <div class="track"><div class="bar" style="width:22.93%;background:#8b5cf6"></div></div>
+            </div><div class="bar-row">
+              <div class="bar-label"><span>Office Supplies <small>· 1 invoice</small></span>
+              <b>$267.68</b></div>
+              <div class="track"><div class="bar" style="width:13.10%;background:#64748b"></div></div>
+            </div>
+            <p class="note">Includes flagged invoices at their stated amounts; excludes duplicates.</p>
+          </div>
+          <div class="card totals">
+            <h2>Financial summary</h2>
+            <div class="total-label">Reported total (USD)</div>
+            <div class="big-total">$5,789.56</div>
+            <dl>
+              <div><dt>Validated amount</dt><dd>$4,796.16</dd></div>
+              <div><dt>Amount under review</dt><dd>$993.40</dd></div>
+              <div><dt>Subtotal</dt><dd>$5,476.00</dd></div>
+              <div><dt>Tax</dt><dd>$293.56</dd></div>
+            </dl>
+            <p class="note">Amounts are reported as extracted and are not automatically corrected.</p>
+          </div>
+        </section>
+<section class="card anomalies"><h2>Flagged anomalies</h2><article class="anomaly flagged">
+              <div class="anomaly-head"><div><strong>BR-3091</strong>
+              <span> · BrightSpark Media</span></div><span class="badge flagged">Needs review</span></div>
+              <ul><li>Tax at 6%: expected USD 53.40, found USD 83.40 (difference +30.00).</li><li>Subtotal + stated tax: expected USD 973.40, found USD 993.40 (difference +20.00).</li></ul></article><article class="anomaly duplicate">
+              <div class="anomaly-head"><div><strong>CL-2026-1201</strong>
+              <span> · Nimbus Cloud Services</span></div><span class="badge duplicate">Duplicate</span></div>
+              <ul><li>Duplicate of CL-2026-1201 from 01_CL-2026-1201.txt; excluded from financial totals.</li></ul></article></section>
+<section class="card">
+<h2>Extracted invoices</h2>
+<div class="controls">
+<input id="search" type="search" placeholder="Search invoice, vendor, or category" aria-label="Search invoices">
+<select id="status" aria-label="Filter by status"><option value="all">All statuses</option>
+<option value="valid">Validated</option><option value="flagged">Needs review</option><option value="duplicate">Duplicate</option></select>
+</div>
+<div class="table-wrap"><table>
+<thead><tr><th>Invoice</th><th>Vendor</th><th>Date</th><th>Category</th><th class="num">Subtotal</th><th class="num">Tax</th><th class="num">Total</th><th>Status</th></tr></thead>
+<tbody class="invoice-group" data-status="valid" data-search="cl-2026-1201 nimbus cloud services software 01_cl-2026-1201.txt">
+          <tr class="invoice">
+            <td><button class="expand" aria-expanded="false" aria-controls="detail-0">CL-2026-1201</button></td>
+            <td>Nimbus Cloud Services</td><td>2026-12-01</td><td>Software</td>
+            <td class="num">$700.00</td>
+            <td class="num">$56.00</td>
+            <td class="num"><strong>$756.00</strong></td>
+            <td><span class="badge valid">Validated</span></td>
+          </tr>
+          <tr class="detail" id="detail-0" hidden><td colspan="8">
+            <div class="detail-inner"><p class="muted">Source: 01_CL-2026-1201.txt · Extraction: offline · Category: document</p>
+            <table class="inner-table"><thead><tr><th>Description</th><th class="num">Qty</th><th class="num">Unit price</th><th class="num">Amount</th></tr></thead>
+            <tbody><tr><td>Cloud compute - monthly</td><td class='num'>1</td><td class='num'>$480.00</td><td class='num'>$480.00</td></tr><tr><td>Managed database</td><td class='num'>1</td><td class='num'>$220.00</td><td class='num'>$220.00</td></tr></tbody></table></div>
+          </td></tr>
+        </tbody><tbody class="invoice-group" data-status="valid" data-search="ps-8842 pixel &amp; pine studio marketing 02_ps-8842.md">
+          <tr class="invoice">
+            <td><button class="expand" aria-expanded="false" aria-controls="detail-1">PS-8842</button></td>
+            <td>Pixel &amp; Pine Studio</td><td>2026-12-03</td><td>Marketing</td>
+            <td class="num">$1,050.00</td>
+            <td class="num">$0.00</td>
+            <td class="num"><strong>$1,050.00</strong></td>
+            <td><span class="badge valid">Validated</span></td>
+          </tr>
+          <tr class="detail" id="detail-1" hidden><td colspan="8">
+            <div class="detail-inner"><p class="muted">Source: 02_PS-8842.md · Extraction: offline · Category: inferred</p>
+            <table class="inner-table"><thead><tr><th>Description</th><th class="num">Qty</th><th class="num">Unit price</th><th class="num">Amount</th></tr></thead>
+            <tbody><tr><td>Brand design services</td><td class='num'>6</td><td class='num'>$125.00</td><td class='num'>$750.00</td></tr><tr><td>Social media graphics</td><td class='num'>4</td><td class='num'>$75.00</td><td class='num'>$300.00</td></tr></tbody></table></div>
+          </td></tr>
+        </tbody><tbody class="invoice-group" data-status="valid" data-search="os-10458 meadow office supply office supplies 03_os-10458.html">
+          <tr class="invoice">
+            <td><button class="expand" aria-expanded="false" aria-controls="detail-2">OS-10458</button></td>
+            <td>Meadow Office Supply</td><td>2026-12-05</td><td>Office Supplies</td>
+            <td class="num">$249.00</td>
+            <td class="num">$18.68</td>
+            <td class="num"><strong>$267.68</strong></td>
+            <td><span class="badge valid">Validated</span></td>
+          </tr>
+          <tr class="detail" id="detail-2" hidden><td colspan="8">
+            <div class="detail-inner"><p class="muted">Source: 03_OS-10458.html · Extraction: offline · Category: document</p>
+            <table class="inner-table"><thead><tr><th>Description</th><th class="num">Qty</th><th class="num">Unit price</th><th class="num">Amount</th></tr></thead>
+            <tbody><tr><td>Recycled printer paper</td><td class='num'>10</td><td class='num'>$8.50</td><td class='num'>$85.00</td></tr><tr><td>Ergonomic desk organizers</td><td class='num'>4</td><td class='num'>$32.00</td><td class='num'>$128.00</td></tr><tr><td>Whiteboard markers</td><td class='num'>6</td><td class='num'>$6.00</td><td class='num'>$36.00</td></tr></tbody></table></div>
+          </td></tr>
+        </tbody><tbody class="invoice-group" data-status="valid" data-search="sw-77310 swiftroute logistics logistics 04_sw-77310.txt">
+          <tr class="invoice">
+            <td><button class="expand" aria-expanded="false" aria-controls="detail-3">SW-77310</button></td>
+            <td>SwiftRoute Logistics</td><td>2026-12-08</td><td>Logistics</td>
+            <td class="num">$640.00</td>
+            <td class="num">$32.00</td>
+            <td class="num"><strong>$672.00</strong></td>
+            <td><span class="badge valid">Validated</span></td>
+          </tr>
+          <tr class="detail" id="detail-3" hidden><td colspan="8">
+            <div class="detail-inner"><p class="muted">Source: 04_SW-77310.txt · Extraction: offline · Category: inferred</p>
+            <table class="inner-table"><thead><tr><th>Description</th><th class="num">Qty</th><th class="num">Unit price</th><th class="num">Amount</th></tr></thead>
+            <tbody><tr><td>Regional freight shipment</td><td class='num'>3</td><td class='num'>$185.00</td><td class='num'>$555.00</td></tr><tr><td>Express courier delivery</td><td class='num'>2</td><td class='num'>$42.50</td><td class='num'>$85.00</td></tr></tbody></table></div>
+          </td></tr>
+        </tbody><tbody class="invoice-group" data-status="valid" data-search="at-2026-044 atlas business travel travel 05_at-2026-044.html">
+          <tr class="invoice">
+            <td><button class="expand" aria-expanded="false" aria-controls="detail-4">AT-2026-044</button></td>
+            <td>Atlas Business Travel</td><td>2026-12-10</td><td>Travel</td>
+            <td class="num">$426.00</td>
+            <td class="num">$42.60</td>
+            <td class="num"><strong>$468.60</strong></td>
+            <td><span class="badge valid">Validated</span></td>
+          </tr>
+          <tr class="detail" id="detail-4" hidden><td colspan="8">
+            <div class="detail-inner"><p class="muted">Source: 05_AT-2026-044.html · Extraction: offline · Category: document</p>
+            <table class="inner-table"><thead><tr><th>Description</th><th class="num">Qty</th><th class="num">Unit price</th><th class="num">Amount</th></tr></thead>
+            <tbody><tr><td>Hotel accommodation</td><td class='num'>2</td><td class='num'>$168.00</td><td class='num'>$336.00</td></tr><tr><td>Airport transfer</td><td class='num'>2</td><td class='num'>$45.00</td><td class='num'>$90.00</td></tr></tbody></table></div>
+          </td></tr>
+        </tbody><tbody class="invoice-group" data-status="valid" data-search="lg-5520 lumen workspace software 06_lg-5520.md">
+          <tr class="invoice">
+            <td><button class="expand" aria-expanded="false" aria-controls="detail-5">LG-5520</button></td>
+            <td>Lumen Workspace</td><td>2026-12-12</td><td>Software</td>
+            <td class="num">$276.00</td>
+            <td class="num">$22.08</td>
+            <td class="num"><strong>$298.08</strong></td>
+            <td><span class="badge valid">Validated</span></td>
+          </tr>
+          <tr class="detail" id="detail-5" hidden><td colspan="8">
+            <div class="detail-inner"><p class="muted">Source: 06_LG-5520.md · Extraction: offline · Category: inferred</p>
+            <table class="inner-table"><thead><tr><th>Description</th><th class="num">Qty</th><th class="num">Unit price</th><th class="num">Amount</th></tr></thead>
+            <tbody><tr><td>Project management software seats</td><td class='num'>12</td><td class='num'>$18.00</td><td class='num'>$216.00</td></tr><tr><td>Cloud storage subscription</td><td class='num'>1</td><td class='num'>$60.00</td><td class='num'>$60.00</td></tr></tbody></table></div>
+          </td></tr>
+        </tbody><tbody class="invoice-group" data-status="flagged" data-search="br-3091 brightspark media marketing 07_br-3091.txt">
+          <tr class="invoice">
+            <td><button class="expand" aria-expanded="false" aria-controls="detail-6">BR-3091</button></td>
+            <td>BrightSpark Media</td><td>2026-12-15</td><td>Marketing</td>
+            <td class="num">$890.00</td>
+            <td class="num">$83.40</td>
+            <td class="num"><strong>$993.40</strong></td>
+            <td><span class="badge flagged">Needs review</span></td>
+          </tr>
+          <tr class="detail" id="detail-6" hidden><td colspan="8">
+            <div class="detail-inner"><p class="muted">Source: 07_BR-3091.txt · Extraction: offline · Category: document</p>
+            <table class="inner-table"><thead><tr><th>Description</th><th class="num">Qty</th><th class="num">Unit price</th><th class="num">Amount</th></tr></thead>
+            <tbody><tr><td>Search advertising campaign</td><td class='num'>1</td><td class='num'>$650.00</td><td class='num'>$650.00</td></tr><tr><td>Newsletter placement</td><td class='num'>2</td><td class='num'>$120.00</td><td class='num'>$240.00</td></tr></tbody></table></div>
+          </td></tr>
+        </tbody><tbody class="invoice-group" data-status="valid" data-search="eq-6184 coreline electronics equipment 08_eq-6184.html">
+          <tr class="invoice">
+            <td><button class="expand" aria-expanded="false" aria-controls="detail-7">EQ-6184</button></td>
+            <td>Coreline Electronics</td><td>2026-12-18</td><td>Equipment</td>
+            <td class="num">$485.00</td>
+            <td class="num">$38.80</td>
+            <td class="num"><strong>$523.80</strong></td>
+            <td><span class="badge valid">Validated</span></td>
+          </tr>
+          <tr class="detail" id="detail-7" hidden><td colspan="8">
+            <div class="detail-inner"><p class="muted">Source: 08_EQ-6184.html · Extraction: offline · Category: inferred</p>
+            <table class="inner-table"><thead><tr><th>Description</th><th class="num">Qty</th><th class="num">Unit price</th><th class="num">Amount</th></tr></thead>
+            <tbody><tr><td>USB-C docking station</td><td class='num'>2</td><td class='num'>$145.00</td><td class='num'>$290.00</td></tr><tr><td>Wireless keyboard</td><td class='num'>3</td><td class='num'>$65.00</td><td class='num'>$195.00</td></tr></tbody></table></div>
+          </td></tr>
+        </tbody><tbody class="invoice-group" data-status="valid" data-search="fc-9017 clearledger advisory professional services 09_fc-9017.md">
+          <tr class="invoice">
+            <td><button class="expand" aria-expanded="false" aria-controls="detail-8">FC-9017</button></td>
+            <td>ClearLedger Advisory</td><td>2026-12-21</td><td>Professional Services</td>
+            <td class="num">$760.00</td>
+            <td class="num">$0.00</td>
+            <td class="num"><strong>$760.00</strong></td>
+            <td><span class="badge valid">Validated</span></td>
+          </tr>
+          <tr class="detail" id="detail-8" hidden><td colspan="8">
+            <div class="detail-inner"><p class="muted">Source: 09_FC-9017.md · Extraction: offline · Category: document</p>
+            <table class="inner-table"><thead><tr><th>Description</th><th class="num">Qty</th><th class="num">Unit price</th><th class="num">Amount</th></tr></thead>
+            <tbody><tr><td>Monthly bookkeeping</td><td class='num'>1</td><td class='num'>$540.00</td><td class='num'>$540.00</td></tr><tr><td>Financial review consultation</td><td class='num'>2</td><td class='num'>$110.00</td><td class='num'>$220.00</td></tr></tbody></table></div>
+          </td></tr>
+        </tbody><tbody class="invoice-group" data-status="duplicate" data-search="cl-2026-1201 nimbus cloud services software 10_cl-2026-1201_resubmitted.md">
+          <tr class="invoice">
+            <td><button class="expand" aria-expanded="false" aria-controls="detail-9">CL-2026-1201</button></td>
+            <td>Nimbus Cloud Services</td><td>2026-12-01</td><td>Software</td>
+            <td class="num">$700.00</td>
+            <td class="num">$56.00</td>
+            <td class="num"><strong>$756.00</strong></td>
+            <td><span class="badge duplicate">Duplicate</span></td>
+          </tr>
+          <tr class="detail" id="detail-9" hidden><td colspan="8">
+            <div class="detail-inner"><p class="muted">Source: 10_CL-2026-1201_resubmitted.md · Extraction: offline · Category: document</p>
+            <table class="inner-table"><thead><tr><th>Description</th><th class="num">Qty</th><th class="num">Unit price</th><th class="num">Amount</th></tr></thead>
+            <tbody><tr><td>Cloud compute - monthly</td><td class='num'>1</td><td class='num'>$480.00</td><td class='num'>$480.00</td></tr><tr><td>Managed database</td><td class='num'>1</td><td class='num'>$220.00</td><td class='num'>$220.00</td></tr></tbody></table></div>
+          </td></tr>
+        </tbody>
+</table></div>
+<p class="note" id="count" aria-live="polite"></p>
+</section>
+<footer>Portfolio demonstration using fictional sample data. Extraction method: offline. Select an invoice number to view its line items.</footer>
+</main>
+<script>
+const search = document.getElementById("search");
+const status = document.getElementById("status");
+function filterRows() {
+  let visible = 0;
+  const query = search.value.trim().toLowerCase();
+  document.querySelectorAll(".invoice-group").forEach(group => {
+    const show = (status.value === "all" || group.dataset.status === status.value)
+      && group.dataset.search.includes(query);
+    group.hidden = !show;
+    if (show) visible++;
+  });
+  document.getElementById("count").textContent = "Showing " + visible + " of " + document.querySelectorAll(".invoice-group").length + " documents.";
+}
+search.addEventListener("input", filterRows);
+status.addEventListener("change", filterRows);
+document.querySelectorAll(".expand").forEach(button => {
+  button.addEventListener("click", () => {
+    const detail = document.getElementById(button.getAttribute("aria-controls"));
+    detail.hidden = !detail.hidden;
+    button.setAttribute("aria-expanded", String(!detail.hidden));
+  });
+});
+filterRows();
+</script>
+</body>
+</html>

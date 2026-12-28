@@ -1,0 +1,41 @@
+snapshot_date,store,sku,product_name,category,currency,price,stock_status,dataset
+2026-12-27,Northline Supply,HO-1001,Ergo Mesh Office Chair,Furniture,USD,244.02,in_stock,SAMPLE DEMO DATASET
+2026-12-27,Northline Supply,HO-1002,Electric Standing Desk 140 cm,Furniture,USD,424.71,in_stock,SAMPLE DEMO DATASET
+2026-12-27,Northline Supply,HO-1003,Adjustable Monitor Arm,Accessories,USD,89.00,in_stock,SAMPLE DEMO DATASET
+2026-12-27,Northline Supply,HO-1004,Mechanical Keyboard K75,Electronics,USD,130.29,in_stock,SAMPLE DEMO DATASET
+2026-12-27,Northline Supply,HO-1005,Wireless Ergonomic Mouse,Electronics,USD,60.18,in_stock,SAMPLE DEMO DATASET
+2026-12-27,Northline Supply,HO-1006,27-inch QHD Monitor,Electronics,USD,312.62,in_stock,SAMPLE DEMO DATASET
+2026-12-27,Northline Supply,HO-1007,USB-C Docking Station,Electronics,USD,147.51,in_stock,SAMPLE DEMO DATASET
+2026-12-27,Northline Supply,HO-1008,Noise-Canceling Headset,Electronics,USD,179.00,in_stock,SAMPLE DEMO DATASET
+2026-12-27,Northline Supply,HO-1009,LED Desk Lamp Pro,Lighting,USD,64.64,in_stock,SAMPLE DEMO DATASET
+2026-12-27,Northline Supply,HO-1010,Aluminum Laptop Stand,Accessories,USD,45.90,in_stock,SAMPLE DEMO DATASET
+2026-12-27,Northline Supply,HO-1011,Felt Desk Mat XL,Accessories,USD,31.36,in_stock,SAMPLE DEMO DATASET
+2026-12-27,Northline Supply,HO-1012,Full HD Webcam,Electronics,USD,78.21,in_stock,SAMPLE DEMO DATASET
+2026-12-27,Northline Supply,HO-1013,Oak Bookshelf,Furniture,USD,189.00,out_of_stock,SAMPLE DEMO DATASET
+2026-12-27,Northline Supply,HO-1014,Smart Floor Lamp,Lighting,USD,120.19,in_stock,SAMPLE DEMO DATASET
+2026-12-27,Alpenwerk Home,HO-1001,Ergo Mesh Office Chair,Furniture,EUR,232.86,in_stock,SAMPLE DEMO DATASET
+2026-12-27,Alpenwerk Home,HO-1002,Electric Standing Desk 140 cm,Furniture,EUR,409.14,in_stock,SAMPLE DEMO DATASET
+2026-12-27,Alpenwerk Home,HO-1003,Adjustable Monitor Arm,Accessories,EUR,86.53,in_stock,SAMPLE DEMO DATASET
+2026-12-27,Alpenwerk Home,HO-1004,Mechanical Keyboard K75,Electronics,EUR,121.83,in_stock,SAMPLE DEMO DATASET
+2026-12-27,Alpenwerk Home,HO-1005,Wireless Ergonomic Mouse,Electronics,EUR,56.81,in_stock,SAMPLE DEMO DATASET
+2026-12-27,Alpenwerk Home,HO-1006,27-inch QHD Monitor,Electronics,EUR,298.32,in_stock,SAMPLE DEMO DATASET
+2026-12-27,Alpenwerk Home,HO-1007,USB-C Docking Station,Electronics,EUR,142.10,in_stock,SAMPLE DEMO DATASET
+2026-12-27,Alpenwerk Home,HO-1008,Noise-Canceling Headset,Electronics,EUR,174.03,in_stock,SAMPLE DEMO DATASET
+2026-12-27,Alpenwerk Home,HO-1009,LED Desk Lamp Pro,Lighting,EUR,60.44,in_stock,SAMPLE DEMO DATASET
+2026-12-27,Alpenwerk Home,HO-1010,Aluminum Laptop Stand,Accessories,EUR,43.33,in_stock,SAMPLE DEMO DATASET
+2026-12-27,Alpenwerk Home,HO-1011,Felt Desk Mat XL,Accessories,EUR,29.93,out_of_stock,SAMPLE DEMO DATASET
+2026-12-27,Alpenwerk Home,HO-1012,Full HD Webcam,Electronics,EUR,75.34,in_stock,SAMPLE DEMO DATASET
+2026-12-27,Alpenwerk Home,HO-1013,Oak Bookshelf,Furniture,EUR,183.75,in_stock,SAMPLE DEMO DATASET
+2026-12-27,Harbor & Co.,HO-1001,Ergo Mesh Office Chair,Furniture,GBP,188.22,in_stock,SAMPLE DEMO DATASET
+2026-12-27,Harbor & Co.,HO-1002,Electric Standing Desk 140 cm,Furniture,GBP,334.42,in_stock,SAMPLE DEMO DATASET
+2026-12-27,Harbor & Co.,HO-1003,Adjustable Monitor Arm,Accessories,GBP,67.98,out_of_stock,SAMPLE DEMO DATASET
+2026-12-27,Harbor & Co.,HO-1004,Mechanical Keyboard K75,Electronics,GBP,101.57,in_stock,SAMPLE DEMO DATASET
+2026-12-27,Harbor & Co.,HO-1005,Wireless Ergonomic Mouse,Electronics,GBP,45.53,in_stock,SAMPLE DEMO DATASET
+2026-12-27,Harbor & Co.,HO-1006,27-inch QHD Monitor,Electronics,GBP,241.13,in_stock,SAMPLE DEMO DATASET
+2026-12-27,Harbor & Co.,HO-1007,USB-C Docking Station,Electronics,GBP,116.15,in_stock,SAMPLE DEMO DATASET
+2026-12-27,Harbor & Co.,HO-1008,Noise-Canceling Headset,Electronics,GBP,136.72,in_stock,SAMPLE DEMO DATASET
+2026-12-27,Harbor & Co.,HO-1009,LED Desk Lamp Pro,Lighting,GBP,50.39,in_stock,SAMPLE DEMO DATASET
+2026-12-27,Harbor & Co.,HO-1010,Aluminum Laptop Stand,Accessories,GBP,34.72,in_stock,SAMPLE DEMO DATASET
+2026-12-27,Harbor & Co.,HO-1011,Felt Desk Mat XL,Accessories,GBP,24.19,in_stock,SAMPLE DEMO DATASET
+2026-12-27,Harbor & Co.,HO-1012,Full HD Webcam,Electronics,GBP,61.58,in_stock,SAMPLE DEMO DATASET
+2026-12-27,Harbor & Co.,HO-1013,Oak Bookshelf,Furniture,GBP,144.35,in_stock,SAMPLE DEMO DATASET

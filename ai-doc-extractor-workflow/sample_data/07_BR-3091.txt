@@ -1,0 +1,19 @@
+SAMPLE DEMO DATASET - Fictional invoice for demonstration only.
+========================================================================
+INVOICE
+Invoice Number: BR-3091
+Vendor: BrightSpark Media
+Invoice Date: 2026-12-15
+Bill To: Demo Company (fictional)
+Currency: USD
+Category: Marketing
+
+Item | Qty | Unit Price | Amount
+Search advertising campaign | 1 | 650.00 | 650.00
+Newsletter placement | 2 | 120.00 | 240.00
+
+Subtotal: USD 890.00
+Tax (6%): USD 83.40
+Total: USD 993.40
+
+Payment terms: Net 30

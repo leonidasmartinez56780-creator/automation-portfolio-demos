@@ -1,0 +1,380 @@
+{
+  "dataset": "SAMPLE DEMO DATASET",
+  "summary": {
+    "documents": 10,
+    "valid": 8,
+    "flagged": 1,
+    "duplicates": 1,
+    "by_currency": {
+      "USD": {
+        "reported_total": "5789.56",
+        "validated_total": "4796.16",
+        "review_total": "993.40",
+        "subtotal": "5476.00",
+        "tax": "293.56",
+        "categories": {
+          "Marketing": {
+            "total": "2043.40",
+            "count": 2
+          },
+          "Software": {
+            "total": "1054.08",
+            "count": 2
+          },
+          "Professional Services": {
+            "total": "760.00",
+            "count": 1
+          },
+          "Logistics": {
+            "total": "672.00",
+            "count": 1
+          },
+          "Equipment": {
+            "total": "523.80",
+            "count": 1
+          },
+          "Travel": {
+            "total": "468.60",
+            "count": 1
+          },
+          "Office Supplies": {
+            "total": "267.68",
+            "count": 1
+          }
+        }
+      }
+    }
+  },
+  "invoices": [
+    {
+      "invoice_id": "CL-2026-1201",
+      "vendor": "Nimbus Cloud Services",
+      "currency": "USD",
+      "date": "2026-12-01",
+      "subtotal": "700.00",
+      "tax": "56.00",
+      "total": "756.00",
+      "tax_rate": "0.08",
+      "line_items": [
+        {
+          "description": "Cloud compute - monthly",
+          "quantity": "1",
+          "unit_price": "480.00",
+          "amount": "480.00"
+        },
+        {
+          "description": "Managed database",
+          "quantity": "1",
+          "unit_price": "220.00",
+          "amount": "220.00"
+        }
+      ],
+      "category": "Software",
+      "category_source": "document",
+      "issues": [],
+      "status": "valid",
+      "duplicate_of": null,
+      "source_file": "01_CL-2026-1201.txt",
+      "extraction_method": "offline"
+    },
+    {
+      "invoice_id": "PS-8842",
+      "vendor": "Pixel & Pine Studio",
+      "currency": "USD",
+      "date": "2026-12-03",
+      "subtotal": "1050.00",
+      "tax": "0.00",
+      "total": "1050.00",
+      "tax_rate": "0",
+      "line_items": [
+        {
+          "description": "Brand design services",
+          "quantity": "6",
+          "unit_price": "125.00",
+          "amount": "750.00"
+        },
+        {
+          "description": "Social media graphics",
+          "quantity": "4",
+          "unit_price": "75.00",
+          "amount": "300.00"
+        }
+      ],
+      "category": "Marketing",
+      "category_source": "inferred",
+      "issues": [],
+      "status": "valid",
+      "duplicate_of": null,
+      "source_file": "02_PS-8842.md",
+      "extraction_method": "offline"
+    },
+    {
+      "invoice_id": "OS-10458",
+      "vendor": "Meadow Office Supply",
+      "currency": "USD",
+      "date": "2026-12-05",
+      "subtotal": "249.00",
+      "tax": "18.68",
+      "total": "267.68",
+      "tax_rate": "0.075",
+      "line_items": [
+        {
+          "description": "Recycled printer paper",
+          "quantity": "10",
+          "unit_price": "8.50",
+          "amount": "85.00"
+        },
+        {
+          "description": "Ergonomic desk organizers",
+          "quantity": "4",
+          "unit_price": "32.00",
+          "amount": "128.00"
+        },
+        {
+          "description": "Whiteboard markers",
+          "quantity": "6",
+          "unit_price": "6.00",
+          "amount": "36.00"
+        }
+      ],
+      "category": "Office Supplies",
+      "category_source": "document",
+      "issues": [],
+      "status": "valid",
+      "duplicate_of": null,
+      "source_file": "03_OS-10458.html",
+      "extraction_method": "offline"
+    },
+    {
+      "invoice_id": "SW-77310",
+      "vendor": "SwiftRoute Logistics",
+      "currency": "USD",
+      "date": "2026-12-08",
+      "subtotal": "640.00",
+      "tax": "32.00",
+      "total": "672.00",
+      "tax_rate": "0.05",
+      "line_items": [
+        {
+          "description": "Regional freight shipment",
+          "quantity": "3",
+          "unit_price": "185.00",
+          "amount": "555.00"
+        },
+        {
+          "description": "Express courier delivery",
+          "quantity": "2",
+          "unit_price": "42.50",
+          "amount": "85.00"
+        }
+      ],
+      "category": "Logistics",
+      "category_source": "inferred",
+      "issues": [],
+      "status": "valid",
+      "duplicate_of": null,
+      "source_file": "04_SW-77310.txt",
+      "extraction_method": "offline"
+    },
+    {
+      "invoice_id": "AT-2026-044",
+      "vendor": "Atlas Business Travel",
+      "currency": "USD",
+      "date": "2026-12-10",
+      "subtotal": "426.00",
+      "tax": "42.60",
+      "total": "468.60",
+      "tax_rate": "0.1",
+      "line_items": [
+        {
+          "description": "Hotel accommodation",
+          "quantity": "2",
+          "unit_price": "168.00",
+          "amount": "336.00"
+        },
+        {
+          "description": "Airport transfer",
+          "quantity": "2",
+          "unit_price": "45.00",
+          "amount": "90.00"
+        }
+      ],
+      "category": "Travel",
+      "category_source": "document",
+      "issues": [],
+      "status": "valid",
+      "duplicate_of": null,
+      "source_file": "05_AT-2026-044.html",
+      "extraction_method": "offline"
+    },
+    {
+      "invoice_id": "LG-5520",
+      "vendor": "Lumen Workspace",
+      "currency": "USD",
+      "date": "2026-12-12",
+      "subtotal": "276.00",
+      "tax": "22.08",
+      "total": "298.08",
+      "tax_rate": "0.08",
+      "line_items": [
+        {
+          "description": "Project management software seats",
+          "quantity": "12",
+          "unit_price": "18.00",
+          "amount": "216.00"
+        },
+        {
+          "description": "Cloud storage subscription",
+          "quantity": "1",
+          "unit_price": "60.00",
+          "amount": "60.00"
+        }
+      ],
+      "category": "Software",
+      "category_source": "inferred",
+      "issues": [],
+      "status": "valid",
+      "duplicate_of": null,
+      "source_file": "06_LG-5520.md",
+      "extraction_method": "offline"
+    },
+    {
+      "invoice_id": "BR-3091",
+      "vendor": "BrightSpark Media",
+      "currency": "USD",
+      "date": "2026-12-15",
+      "subtotal": "890.00",
+      "tax": "83.40",
+      "total": "993.40",
+      "tax_rate": "0.06",
+      "line_items": [
+        {
+          "description": "Search advertising campaign",
+          "quantity": "1",
+          "unit_price": "650.00",
+          "amount": "650.00"
+        },
+        {
+          "description": "Newsletter placement",
+          "quantity": "2",
+          "unit_price": "120.00",
+          "amount": "240.00"
+        }
+      ],
+      "category": "Marketing",
+      "category_source": "document",
+      "issues": [
+        {
+          "code": "tax_mismatch",
+          "message": "Tax at 6%: expected USD 53.40, found USD 83.40 (difference +30.00)."
+        },
+        {
+          "code": "total_mismatch",
+          "message": "Subtotal + stated tax: expected USD 973.40, found USD 993.40 (difference +20.00)."
+        }
+      ],
+      "status": "flagged",
+      "duplicate_of": null,
+      "source_file": "07_BR-3091.txt",
+      "extraction_method": "offline"
+    },
+    {
+      "invoice_id": "EQ-6184",
+      "vendor": "Coreline Electronics",
+      "currency": "USD",
+      "date": "2026-12-18",
+      "subtotal": "485.00",
+      "tax": "38.80",
+      "total": "523.80",
+      "tax_rate": "0.08",
+      "line_items": [
+        {
+          "description": "USB-C docking station",
+          "quantity": "2",
+          "unit_price": "145.00",
+          "amount": "290.00"
+        },
+        {
+          "description": "Wireless keyboard",
+          "quantity": "3",
+          "unit_price": "65.00",
+          "amount": "195.00"
+        }
+      ],
+      "category": "Equipment",
+      "category_source": "inferred",
+      "issues": [],
+      "status": "valid",
+      "duplicate_of": null,
+      "source_file": "08_EQ-6184.html",
+      "extraction_method": "offline"
+    },
+    {
+      "invoice_id": "FC-9017",
+      "vendor": "ClearLedger Advisory",
+      "currency": "USD",
+      "date": "2026-12-21",
+      "subtotal": "760.00",
+      "tax": "0.00",
+      "total": "760.00",
+      "tax_rate": "0",
+      "line_items": [
+        {
+          "description": "Monthly bookkeeping",
+          "quantity": "1",
+          "unit_price": "540.00",
+          "amount": "540.00"
+        },
+        {
+          "description": "Financial review consultation",
+          "quantity": "2",
+          "unit_price": "110.00",
+          "amount": "220.00"
+        }
+      ],
+      "category": "Professional Services",
+      "category_source": "document",
+      "issues": [],
+      "status": "valid",
+      "duplicate_of": null,
+      "source_file": "09_FC-9017.md",
+      "extraction_method": "offline"
+    },
+    {
+      "invoice_id": "CL-2026-1201",
+      "vendor": "Nimbus Cloud Services",
+      "currency": "USD",
+      "date": "2026-12-01",
+      "subtotal": "700.00",
+      "tax": "56.00",
+      "total": "756.00",
+      "tax_rate": "0.08",
+      "line_items": [
+        {
+          "description": "Cloud compute - monthly",
+          "quantity": "1",
+          "unit_price": "480.00",
+          "amount": "480.00"
+        },
+        {
+          "description": "Managed database",
+          "quantity": "1",
+          "unit_price": "220.00",
+          "amount": "220.00"
+        }
+      ],
+      "category": "Software",
+      "category_source": "document",
+      "issues": [
+        {
+          "code": "duplicate_invoice",
+          "message": "Duplicate of CL-2026-1201 from 01_CL-2026-1201.txt; excluded from financial totals."
+        }
+      ],
+      "status": "duplicate",
+      "duplicate_of": "01_CL-2026-1201.txt",
+      "source_file": "10_CL-2026-1201_resubmitted.md",
+      "extraction_method": "offline"
+    }
+  ]
+}
